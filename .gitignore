@@ -1,0 +1,31 @@
+# Archivos y carpetas de entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de configuración de IDEs
+.idea/
+.vscode/
+*.sublime-workspace
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+
+# Archivos de logs
+*.log
+
+# Archivos de dependencias
+*.egg-info/
+dist/
+build/
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración sensibles
+.env
+.env.local
+.env.*.local
